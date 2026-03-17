@@ -1,0 +1,15 @@
+﻿using ControlHouseholdExpenses.Domain.Enum;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ControlHouseholdExpenses.Application.DTOs.Category
+{
+    public class UpdateCategoryDto
+    {
+        public string Description { get; set; }
+        public PurposeStatus Purpose { get; set; }
+    }
+}

@@ -1,0 +1,40 @@
+.category-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.category-error {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  color: #dc2626;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.purpose-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 110px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.purpose-badge.expense {
+  background: #fdecec;
+  color: #dc2626;
+}
+
+.purpose-badge.income {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.purpose-badge.both {
+  background: #e0f2fe;
+  color: #0284c7;
+}

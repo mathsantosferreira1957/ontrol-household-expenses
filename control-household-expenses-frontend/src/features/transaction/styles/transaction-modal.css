@@ -1,0 +1,145 @@
+.transaction-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.transaction-modal-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.transaction-modal-grid.two-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.transaction-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transaction-modal-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.transaction-modal-field input,
+.transaction-modal-field select {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 14px;
+  color: #111827;
+  outline: none;
+  background: #ffffff;
+}
+
+.transaction-modal-field input:focus,
+.transaction-modal-field select:focus {
+  border-color: #0f75bc;
+  box-shadow: 0 0 0 3px rgba(15, 117, 188, 0.12);
+}
+
+.transaction-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.transaction-modal-button {
+  min-width: 140px;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.transaction-modal-button:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.transaction-modal-button.primary {
+  background: #0f75bc;
+  color: #ffffff;
+}
+
+.transaction-modal-button.secondary {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.transaction-modal-button.danger {
+  background: #ff4d4f;
+  color: #ffffff;
+}
+
+.transaction-modal-error {
+  font-size: 12px;
+  color: #dc2626;
+  margin-top: 2px;
+}
+
+.transaction-modal-loading {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.delete-transaction-modal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  padding-top: 8px;
+}
+
+.delete-transaction-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  background: #fdeaea;
+  color: #ff4d4f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-transaction-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.delete-transaction-subtitle {
+  margin: -6px 0 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+@media (max-width: 640px) {
+  .transaction-modal-grid.two-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .transaction-modal-actions {
+    flex-direction: column;
+  }
+
+  .transaction-modal-button {
+    width: 100%;
+  }
+}

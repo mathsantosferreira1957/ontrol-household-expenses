@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ControlHouseholdExpensesAPI", "ControlHouseholdExpenses\ControlHouseholdExpensesAPI.csproj", "{FB5A71FC-6EBC-47C8-8893-C5CA10A9AEFF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ControlHouseholdExpenses.Domain", "ControlHouseholdExpenses.Domain\ControlHouseholdExpenses.Domain.csproj", "{E71170DC-5AB5-4889-B747-DC162BCBC739}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ControlHouseholdExpenses.Application", "ControlHouseholdExpenses.Application\ControlHouseholdExpenses.Application.csproj", "{55E0CE61-F6E0-4440-8363-5ECD3935F850}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ControlHouseholdExpenses.Infrastructure", "ControlHouseholdExpenses.Infrastructure\ControlHouseholdExpenses.Infrastructure.csproj", "{7143E62C-4D38-4054-BEE4-C637D8834EA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlHouseholdExpenses.Tests", "ControlHouseholdExpenses.Tests\ControlHouseholdExpenses.Tests.csproj", "{96246F33-C507-4075-A725-80752ABBA6DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB5A71FC-6EBC-47C8-8893-C5CA10A9AEFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB5A71FC-6EBC-47C8-8893-C5CA10A9AEFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB5A71FC-6EBC-47C8-8893-C5CA10A9AEFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB5A71FC-6EBC-47C8-8893-C5CA10A9AEFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E71170DC-5AB5-4889-B747-DC162BCBC739}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E71170DC-5AB5-4889-B747-DC162BCBC739}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E71170DC-5AB5-4889-B747-DC162BCBC739}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E71170DC-5AB5-4889-B747-DC162BCBC739}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55E0CE61-F6E0-4440-8363-5ECD3935F850}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55E0CE61-F6E0-4440-8363-5ECD3935F850}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55E0CE61-F6E0-4440-8363-5ECD3935F850}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55E0CE61-F6E0-4440-8363-5ECD3935F850}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7143E62C-4D38-4054-BEE4-C637D8834EA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7143E62C-4D38-4054-BEE4-C637D8834EA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7143E62C-4D38-4054-BEE4-C637D8834EA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7143E62C-4D38-4054-BEE4-C637D8834EA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96246F33-C507-4075-A725-80752ABBA6DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96246F33-C507-4075-A725-80752ABBA6DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96246F33-C507-4075-A725-80752ABBA6DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96246F33-C507-4075-A725-80752ABBA6DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2C6BCFA8-E130-4117-83A8-42ACB9CB43D1}
+	EndGlobalSection
+EndGlobal

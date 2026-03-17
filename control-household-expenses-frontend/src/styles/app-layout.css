@@ -1,0 +1,9 @@
+.app-layout {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.app-layout-content {
+  margin-left: 88px;
+  padding: 24px;
+}
